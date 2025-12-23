@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "temporal-risk-prophet"
+version = "1.0.0"
+description = "Advanced risk forecasting combining Prophet with deep learning"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Dr. Supreeth Mysore", email = "supreeth.mysore@quantresearch.io"}
+]
+keywords = [
+    "risk management",
+    "value-at-risk",
+    "volatility forecasting",
+    "prophet",
+    "quantitative finance",
+    "stress testing"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Office/Business :: Financial :: Investment"
+]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24.0",
+    "pandas>=2.0.0",
+    "scipy>=1.10.0",
+    "torch>=2.0.0"
+]
+
+[project.optional-dependencies]
+prophet = [
+    "prophet>=1.1.0"
+]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+    "black>=23.0.0",
+    "mypy>=1.0.0"
+]
+
+[project.urls]
+Homepage = "https://github.com/drmysore/temporal-risk-prophet"
+Repository = "https://github.com/drmysore/temporal-risk-prophet"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["temporal_risk*"]
